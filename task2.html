@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form using html</title>
+    <style>
+    body {
+        background-color: #eaf3fb;
+        font-family: Georgia, serif;
+        color: #183b5b;
+    }
+
+    fieldset {
+        border: 2px solid #315f85;
+        border-radius: 10px;
+        padding: 25px;
+        background-color: #f5faff;
+        box-shadow: 3px 3px 12px #9bbbd4;
+    }
+
+    legend {
+        color: #174a73;
+        font-size: 25px;
+        font-weight: bold;
+        padding: 5px 12px;
+    }
+
+    label {
+        font-size: 20px;
+        color: #234f70;
+    }
+
+    input {
+        padding: 9px;
+        border: 1.5px solid #6b9fc5;
+        border-radius: 5px;
+        background-color: #ffffff;
+        font-family: Georgia, serif;
+        font-size: 16px;
+        color: #183b5b;
+        margin-top: 5px;
+    }
+
+    input:focus {
+        outline: none;
+        border: 2px solid #21618c;
+        background-color: #edf6ff;
+    }
+
+    input[type="radio"] {
+        accent-color: #21618c;
+    }
+</style>
+</head>
+<body>
+    <form>
+        <fieldset>
+        <legend>User Personal Information</legend>
+        <br><br>
+
+        <label>Name</label>
+        <br>
+        <input type="text" placeholder="Enter your full name">
+        <br><br>
+
+        <label>Email</label>
+        <br>
+        <input type="email" placeholder="Enter your email">
+        <br><br>
+
+        <label>Password</label>
+        <br>
+        <input type="password" placeholder="Enter your password">
+        <br><br>
+
+        <label>Confirm Password<label>
+        <br>
+        <input type="password" placeholder="Confirm your password">
+        <br><br>
+
+        <label>Enter your gender</label>
+        <br>
+        <input type="radio" name="Male" value="Male">Male
+        <input type="radio" name="Female" value="Female">Female
+        <input type="radio" name="Others" value="Others">Others
+         <br><br>
+
+         <label>Date of Birth</label>
+         <br>
+         <input type="date">
+         <br><br>
+
+         <Label>Address</Label>
+         <br>
+         <input type="text" placeholder="Enter your complete address">
+        
+    </form>
+</body>
+</html>
